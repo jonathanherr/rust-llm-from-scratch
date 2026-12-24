@@ -4,7 +4,7 @@ This lesson maps Rust onto C++, Java, Python and JavaScript, then gives you eigh
 
 ## Setup
 
-1. Install Rust from <https://rustup.rs>, or run `rustup update` if you have it. You need 1.85 or newer.
+1. Install Rust from <https://rustup.rs>, or run `rustup update` if you have it. You need a recent version, 1.87 or newer.
 2. In this folder, run `cargo test --test ex01`. It should compile and then fail, because the functions are still `todo!()`.
 3. Fill in `src/ex01_basics.rs` until the tests pass, then move on to `ex02`.
 

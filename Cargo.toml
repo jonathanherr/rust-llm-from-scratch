@@ -1,3 +1,14 @@
 [workspace]
 resolver = "3"
-members = ["stage-1-syntax"]
+members = [
+    "stage-1-syntax",
+    "stage-2-tokenizer",
+    "stage-3-tiny-gpt",
+    "stage-4-modern-gpt",
+    "stage-5-chat",
+]
+
+# Optimise dependencies even in debug builds. Your own code still compiles
+# quickly, and the tensor library is fast enough for the tests.
+[profile.dev.package."*"]
+opt-level = 3

@@ -1,0 +1,7 @@
+[package]
+name = "tiny-gpt"
+version = "0.1.0"
+edition = "2024"
+
+# No dependencies: that is the point of this stage.
+[dependencies]

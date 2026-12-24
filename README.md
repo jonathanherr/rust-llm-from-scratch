@@ -6,24 +6,26 @@ This is a learning project, written for someone who already knows languages such
 
 ## Stages
 
-| Stage | What gets built | Rust | LLM idea | Status |
-|---|---|---|---|---|
-| [1. Syntax sprint](stage-1-syntax) | Eight small exercises | Syntax, structs, enums, `Result` | Tokens, prompts, dot products | Exercises ready |
-| 2. Tokenizer | A byte pair encoding trainer, encoder and decoder | Ownership, borrowing, lifetimes, iterators | How text becomes numbers | Planned |
-| 3. Tiny GPT | Automatic differentiation and a GPT, with no libraries | Traits, `Rc<RefCell<T>>`, closures, generics | Backpropagation, attention, training | Planned |
-| 4. Modern GPT | A larger model on a tensor library | Crates, modules, performance, threads | What changed since GPT-2 | Planned |
-| 5. Chat | Fine-tuning and a streaming chat program | Channels, command line apps, files | How a text predictor becomes an assistant | Planned |
+| Stage | What gets built | Rust | LLM idea |
+|---|---|---|---|
+| [1. Syntax sprint](stage-1-syntax) | Eight small exercises | Syntax, structs, enums, `Result` | Tokens, prompts, dot products |
+| [2. Tokenizer](stage-2-tokenizer) | A byte pair encoding trainer, encoder and decoder | Ownership, borrowing, lifetimes, iterators | How text becomes numbers |
+| [3. Tiny GPT](stage-3-tiny-gpt) | Automatic differentiation and a GPT, with no libraries | Traits, `Rc<RefCell<T>>`, closures, generics | Backpropagation, attention, training |
+| [4. Modern GPT](stage-4-modern-gpt) | A faster model on a tensor library | Crates, builders, threads, channels | What changed since GPT-2 |
+| [5. Chat](stage-5-chat) | Fine-tuning and a streaming chat program | serde, trait-based testing, command line apps | How a text predictor becomes an assistant |
 
 ## Getting started
 
-Install Rust 1.85 or newer from <https://rustup.rs>, then:
+Install the latest stable Rust from <https://rustup.rs>, or run `rustup update`, then:
 
 ```
 cd stage-1-syntax
 cargo test --test ex01
 ```
 
-The tests fail until the `todo!()` stubs in `src/` are filled in. Each stage's README is its lesson.
+The tests fail until the `todo!()` stubs in `src/` are filled in. Each stage's README is its lesson. Within a stage, do the exercises in order, because later ones use earlier ones.
+
+At the end of stages 2 to 5 there is a program to run with your code. Stage 4 trains on the tokenizer you built in stage 2, and stage 5 chats with the model you trained in stage 4. Downloads and trained models go in `data/`, which git ignores.
 
 ## References
 

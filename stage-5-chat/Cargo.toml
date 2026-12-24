@@ -1,0 +1,17 @@
+[package]
+name = "chat"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+candle-core = "0.11.1"
+candle-nn = "0.11.1"
+modern-gpt = { path = "../stage-4-modern-gpt" }
+rand = "0.10.5"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tokenizer = { path = "../stage-2-tokenizer" }
+
+[features]
+# Run on an Apple GPU: cargo run --release --features metal ...
+metal = ["modern-gpt/metal"]
